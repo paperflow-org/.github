@@ -8,4 +8,4 @@
 | [paperflow.docs](https://github.com/paperflow-org/paperflow.docs) | Documentation site: guide, architecture, decisions, FAQ (Astro + Starlight) |
 | [paperflow-viewer](https://github.com/paperflow-org/paperflow-viewer) | Docker container that renders a study's results as a static site (Astro) |
 | [paperflow-demo](https://github.com/paperflow-org/paperflow-demo) | Simulated associativity study; also the CLI's validation target |
-| [paperflow-demo-asr-compressed-audio](https://github.com/paperflow-org/paperflow-demo-asr-compressed-audio) | Demo study: does compressing audio change ASR accuracy, cost and speed? |
+| [research-asr-compressed-audio](https://github.com/paperflow-org/research-asr-compressed-audio) | Study: does compressing audio change ASR accuracy, cost and speed? |
